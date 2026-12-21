@@ -1,10 +1,8 @@
 <?php
 session_start();
+print_r($_SESSION);
 
-if (!isset($_SESSION['id_utilisateur'])) {
-    header('Location: connexion.php'); // ta page avec le formulaire
-    exit;
-}
+
 ?>
 
 

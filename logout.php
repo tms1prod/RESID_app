@@ -1,5 +1,12 @@
 <?php
+session_start();
+session_destroy();
 
+
+
+
+header('Location: index.php');
+exit;
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -17,8 +24,12 @@
         <?php
         include('includes/menu.php');
         ?>
+        <?php
+        include('index.php');
+        ?>
         
     </div>
+
 </body>
 
 </html>

@@ -1,5 +1,8 @@
 <?php
-
+if (isset($_SESSION['id_utilisateur'])) {
+    header('Location: index.php');
+    exit;
+}
 ?>
 
 
@@ -22,7 +25,7 @@
 
         <form action="connexion.php" method="post">
             <label for="mail">email
-                <input required type="email" name="email">
+                <input required type="email" name="email" value="skeur1prod@gmail.com">
             </label>
             <label for="password">password
                 <input required type="password" name="password">
