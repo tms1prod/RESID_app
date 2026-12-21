@@ -11,7 +11,7 @@
     <section id="header">
             
             <a href="index.php">Accueil</a>           
-            <a href="includes/contact.php">contact</a>
+            <a href="contact.php">contact</a>
             <a href="login.php">connexion</a>
             <a href="inscription.php">s'inscrir</a>
             <a href="logout.php">quitter</a>

@@ -8,8 +8,9 @@
     <script src="script.js"></script>
 </head>
 <body>
-    
-        
+    <?php
+    include('index.php')
+    ?>    
    <footer class="footer">
     <div class="contact-card">
         <h2>Contactez-nous</h2>
