@@ -14,7 +14,12 @@
             <a href="contact.php">contact</a>
             <a href="login.php">connexion</a>
             <a href="inscription.php">s'inscrir</a>
-            <a href="logout.php">quitter</a>
+            <!--pour afficher ou cacher quitter-->
+            <?php
+            if(isset($_SESSION['id_utilisateur'])){
+            echo  '<a href="logout.php">quitter</a>';
+            }
+            ?>
             
         </section>
     
