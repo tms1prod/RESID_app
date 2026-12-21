@@ -18,12 +18,14 @@
         <!--<?php
         include('includes/header.php.php');
         ?>-->
-        <form action="connexion">
+
+
+        <form action="connexion.php" method="post">
             <label for="mail">email
-                <input required type="text" name="email">
+                <input required type="email" name="email">
             </label>
             <label for="password">password
-                <input required type="password" name="pass">
+                <input required type="password" name="password">
             </label>
             <button type="submit">connexion</button>
         </form>
