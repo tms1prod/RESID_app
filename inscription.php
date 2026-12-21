@@ -19,23 +19,23 @@
         ?>
         <div class="box-form">
             <form action="inscrire.php">
-                <label for="email">Email</label>
+                <label for="email">Email</label><br>
                     <input required type="text" name="email_inscription"><br><br>
                 <!-- Mot de passe -->
                 
-                <div>
-                    <label for="pwd">Mot de passe</label>
+                <div classe="toggle-pwd">
+                    <label for="pwd">Mot de passe</label><br>
                     <input type="password" name="pass" autocomplete="new_password" id="pwd"
                     minlength="8" required>
                     <button type="button" class="toggle-pwd" data-target="pwd">Voir</button>
                 </div><br>
-
-                <div>
-                    <input
-                        type="password" id="pwd-confirm" minlength="8" name="password_confirm" required autocomplete="new-password"                  
-                    ><br><br>
-                    <button type="button" class="toggle-pwd" data-target="pwd-confirm">Voir</button> 
+                <div classe="toggle-pwd">
+                    <label for="pwd">confirmation de password</label><br>
+                    <input type="password" name="pass" autocomplete="new_password" id="pwd"
+                    minlength="8" required>
+                    <button type="button" class="toggle-pwd" data-target="pwd">Voir</button>
                 </div><br>
+               
                     
                 <button type="submit">s'inscrire</button>
             </form>

@@ -7,12 +7,12 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    color: wheat;
+    color: rgb(19, 19, 19);
 }
 
 body {
     background-color: #2e2d2d;
-    color: #ece6d8;
+    color: #0e0e0d;
     min-height: 100vh;
     font-family: system-ui, sans-serif;
     position: relative;
@@ -81,7 +81,7 @@ body::after {
     border: none;
     border-bottom: 2px solid transparent;
     background: transparent;
-    color: #ece6d8;
+    color: #0e0e0d;
     cursor: pointer;
     font-size: 15px;
     transition: 0.3s;
@@ -101,6 +101,7 @@ body::after {
 .btn-contact:focus-visible {
     outline: 3px solid #93c5fd;
     outline-offset: 3px;
+    color: black;
 }
 
 .tab svg {
@@ -262,8 +263,8 @@ body::after {
 .btn-contact {
     width: 100%;
     padding: 15px;
-    background: #4f46e5;
-    color: #fff;
+    background: #f4f4f4;
+    color: #111111;
     border: none;
     border-radius: 10px;
     font-size: 16px;
@@ -275,10 +276,17 @@ body::after {
 .btn-contact:hover {
     background: #3730a3;
     transform: translateY(-2px);
+    color: #0e0e0d;
+}
+.toggle-pwd{
+    text-align: center;
+    background: #afafaa;
+    color: black;
+    cursor: auto;
 }
 
 .btn-contact span {
-    color: #fff;
+    color: #0f0f0f;
     margin-left: 8px;
     font-size: 20px;
 }
